@@ -1,0 +1,89 @@
+# =========================================
+# Django + DRF .gitignore
+# =========================================
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env
+.venv/
+ENV/
+env/
+
+# Django stuff
+*.log
+*.pot
+*.pyc
+db.sqlite3
+media/
+staticfiles/
+static_root/
+__pycache__/
+
+# Environment & secrets
+.env.local
+.env.*.local
+secrets.json
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Byte-compiled / optimized files
+*.pyc
+*.pyo
+*.pyd
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# PyInstaller
+*.spec
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Migrations (optional — remove if you want to track them)
+*/migrations/__pycache__/
+*/migrations/*.py
+
+# Logs
+logs/
+*.log
+*.out
+*.err
+
+# Temporary files
+tmp/
+temp/
+*.bak
+*.swp
+
+# Static & Build
+node_modules/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# MyPy / Pylint / Pytest
+.mypy_cache/
+.pytest_cache/
+pylint-report.txt
+pytestdebug.log
